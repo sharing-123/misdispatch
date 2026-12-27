@@ -1,0 +1,7 @@
+* text=auto eol=lf
+protocol/PROTOCOL.md -text
+analysis/lib.py -text
+analysis/04_locked_tests.py -text
+*.webp binary
+*.glb binary
+*.ttf binary

@@ -1,0 +1,10 @@
+{
+  "title": "misdispatch: cardiac arrests first dispatched as something else, and the time they lost",
+  "upload_type": "software",
+  "description": "<p>A Python package that measures how often an emergency was first dispatched under another code and how much later help arrived, with the code and aggregate results of a study of 535,426 cardiac arrests in New York City and preregistered tests in New York City and San Francisco.</p>",
+  "creators": [{"name": "Rafi, Muhammad Allam", "orcid": "0009-0000-3771-4486"}],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": ["emergency medical services", "dispatch", "cardiac arrest", "response time", "triage", "open data"],
+  "related_identifiers": [{"identifier": "https://osf.io/udrzg", "relation": "isSupplementedBy", "scheme": "url"}]
+}

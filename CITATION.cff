@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: If you use this software or its results, please cite it as below.
+title: "misdispatch: cardiac arrests first dispatched as something else, and the time they lost"
+type: software
+version: 0.1.0
+date-released: 2026-12-27
+license: MIT
+repository-code: https://github.com/sharing-123/misdispatch
+url: https://sharing-123.github.io/misdispatch/
+keywords: [emergency medical services, dispatch, cardiac arrest, response time, triage, open data]
+authors:
+  - family-names: Rafi
+    given-names: Muhammad Allam
+    orcid: https://orcid.org/0009-0000-3771-4486
+references:
+  - type: generic
+    title: "The first code: preregistered tests of ambulance delay when a life-threatening emergency is first dispatched as something else"
+    url: https://osf.io/udrzg
+    authors:
+      - family-names: Rafi
+        given-names: Muhammad Allam

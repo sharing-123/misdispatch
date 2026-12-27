@@ -1,0 +1,37 @@
+:root { --ink: #080605; --silk: #f4ebdf; --muted: #a99c90; --amber: #ffbe73; --wine: #e0626a; }
+* { box-sizing: border-box; }
+html { background: var(--ink); color: var(--silk); font: 400 17px/1.55 "Instrument Sans", sans-serif; }
+body { margin: 0; overflow-x: clip; }
+#gl { position: fixed; inset: 0; width: 100vw; height: 100vh; display: block; }
+header { position: fixed; left: 72px; top: 44px; z-index: 3; }
+header a { font: 400 27px "Instrument Serif", serif; color: var(--silk); text-decoration: none; }
+em { font-style: italic; color: var(--amber); } em.w, .w { color: var(--wine); } .a { color: var(--amber); }
+#panel { position: fixed; top: 0; bottom: 0; width: 37vw; display: flex; flex-direction: column; justify-content: center; z-index: 2; pointer-events: none; }
+#panel::before { content: ""; position: absolute; z-index: -1; inset: 8% -14vw 8% -16vw; background: radial-gradient(closest-side, #080605e6 0%, #080605c4 42%, #08060566 72%, #08060500); } body.plain #panel::before { display: none; }
+#panel.left { left: 72px; } #panel.right { right: 64px; }
+h1, h2 { font: 400 clamp(36px, 4.5vw, 84px)/1.0 "Instrument Serif", serif; letter-spacing: -0.015em; margin: 0 0 24px; text-wrap: balance; }
+#panel h1 { font-size: clamp(56px, 7.4vw, 136px); line-height: 0.92; }
+#panel p { margin: 0 0 16px; color: #e0d5c9; max-width: 25em; font-size: clamp(16px, 1.5vw, 25px); line-height: 1.46; text-shadow: 0 0 22px #080605, 0 0 8px #080605; }
+#panel .fine { font-size: clamp(13px, 0.95vw, 16px); color: var(--muted); max-width: 34em; }
+#panel a { color: var(--amber); pointer-events: auto; }
+#tags { position: fixed; inset: 0; overflow: hidden; pointer-events: none; z-index: 1; }
+#tags .t { position: absolute; left: 0; top: 0; font: 500 19px "Instrument Sans", sans-serif; white-space: nowrap; text-shadow: 0 0 14px #080605, 0 0 6px #080605, 0 0 3px #080605; font-variant-numeric: tabular-nums; }
+#tags .big { font: 400 40px "Instrument Serif", serif; } #tags .huge { font: 400 66px "Instrument Serif", serif; }
+#tags .a { color: #ffcf96; } #tags .w { color: #f58d88; } #tags .m { color: #c9bbad; }
+#way { position: fixed; left: 72px; right: 72px; bottom: 34px; height: 1px; background: #f4ebdf24; z-index: 3; } #way i { display: block; height: 1px; width: 0; background: var(--amber); box-shadow: 0 0 12px 1px #ff9d3c; }
+.pick { display: flex; flex-wrap: wrap; gap: 10px; pointer-events: auto; margin: 4px 0 22px; max-width: 36em; }
+.pick button { font: 400 clamp(20px, 1.75vw, 29px)/1 "Instrument Serif", serif; color: var(--silk); background: #14100ecc; border: 1px solid #f4ebdf30; border-radius: 4px; padding: 11px 18px 13px; cursor: pointer; transition: color .3s, background .3s, border-color .3s; }
+.pick button:hover { border-color: var(--amber); } .pick .on { background: var(--wine); border-color: var(--wine); color: #1a0308; } .pick .on[data-k="-1"] { background: var(--amber); border-color: var(--amber); }
+button:focus-visible, a:focus-visible { outline: 2px solid var(--amber); outline-offset: 4px; }
+.plain, body.plain #panel { position: static; width: auto; max-width: 42em; margin: 12vh auto; padding: 0 24px; }
+body.plain #panel section { margin-bottom: 72px; } body.plain #gl, body.plain #scroll, body.plain #way { display: none; }
+body.banner header, body.banner #way, body.capture #way { display: none; }
+body.banner #panel { inset: 0; width: 62%; padding-left: 96px; }
+body.banner #panel h1 { font-size: 150px; margin-bottom: 26px; } body.banner #panel p { font-size: 27px; max-width: none; }
+@media (max-width: 820px) {
+  #panel::before { display: none; }
+  html { font-size: 16px; } header { left: 26px; top: 24px; } header a { font-size: 24px; } #way { left: 26px; right: 26px; bottom: 18px; }
+  #panel.left, #panel.right { left: 0; right: 0; width: 100%; padding: 0 26px 46px; justify-content: flex-end; background: linear-gradient(#08060500 44%, #080605d9 62%, #080605f2 80%); }
+  h2 { font-size: 38px; margin-bottom: 14px; } #panel h1 { font-size: 62px; margin-bottom: 16px; } #panel p { margin-bottom: 10px; }
+  #tags .t { font-size: 14px; } #tags .big { font-size: 21px; } #tags .huge { font-size: 36px; } .pick { gap: 7px; margin-bottom: 14px; } .pick button { font-size: 20px; padding: 8px 12px 10px; }
+}

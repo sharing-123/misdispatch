@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>misdispatch, when a cardiac arrest is called something else</title>
+<meta name="description" content="535,426 cardiac arrests in New York City. One in three was first dispatched as something else, and help took about a third longer. One uncut 3D journey from the city to a silent heart.">
+<meta property="og:title" content="misdispatch, when a cardiac arrest is called something else">
+<meta property="og:image" content="https://sharing-123.github.io/misdispatch/card.jpg">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Instrument+Sans:wght@400;500;600&display=swap">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%230a0706'/><path d='M4 12h17' stroke='%23ffb25a' stroke-width='2.4'/><path d='M4 20h24' stroke='%23b3203f' stroke-width='2.4'/></svg>">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports": {"three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js", "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js">
+<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/objects/Reflector.js">
+<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/postprocessing/EffectComposer.js">
+<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/postprocessing/TexturePass.js">
+<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/postprocessing/ShaderPass.js">
+<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/postprocessing/UnrealBloomPass.js">
+<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/postprocessing/OutputPass.js">
+<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/loaders/GLTFLoader.js">
+<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/loaders/TTFLoader.js">
+<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/loaders/FontLoader.js">
+<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/geometries/TextGeometry.js">
+<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/geometries/RoundedBoxGeometry.js">
+<link rel="preload" href="heart.glb" as="fetch" crossorigin>
+</head>
+<body>
+<canvas id="gl" aria-hidden="true"></canvas>
+<div id="tags" aria-hidden="true"></div>
+<header><a href="https://github.com/sharing-123/misdispatch">misdispatch</a></header>
+<main id="panel" class="left"><h1>Called something <em class="w">else</em></h1><p>One cardiac arrest in three reached New York’s ambulance dispatchers under another name.</p></main>
+<div id="way" aria-hidden="true"><i></i></div>
+<div id="scroll"></div>
+<noscript><p class="plain">Among 535,426 cardiac arrests in New York City, 172,848 were first dispatched as something else. The first unit took 1.36 times as long to reach them. The full results are in the repository.</p></noscript>
+<script type="module" src="main.js"></script>
+</body>
+</html>
