@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://sharing-123.github.io/misdispatch/"><img src="https://img.shields.io/badge/Enter_the-city-ffbe73?style=for-the-badge&labelColor=080605" alt="Open the 3D journey"></a>
   <a href="https://colab.research.google.com/github/sharing-123/misdispatch/blob/main/misdispatch.ipynb"><img src="https://img.shields.io/badge/Open_in-Colab-e0626a?style=for-the-badge&labelColor=080605&logo=googlecolab&logoColor=ffbe73" alt="Open the notebook in Colab"></a>
-  <a href="https://osf.io/udrzg"><img src="https://img.shields.io/badge/OSF-registered-9c1430?style=for-the-badge&labelColor=080605" alt="The registration on OSF"></a>
+  <a href="https://doi.org/10.17605/OSF.IO/UDRZG"><img src="https://img.shields.io/badge/OSF-registered-9c1430?style=for-the-badge&labelColor=080605" alt="The registration on OSF"></a>
 <a href="https://doi.org/10.5281/zenodo.25680120"><img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25680120-9c1430?style=for-the-badge&labelColor=080605" alt="Zenodo DOI"></a>
   <a href="https://github.com/sharing-123/misdispatch/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/sharing-123/misdispatch/ci.yml?style=for-the-badge&labelColor=080605&color=6d5f56&label=tests" alt="Test status"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/Licence-MIT-6d5f56?style=for-the-badge&labelColor=080605" alt="MIT licence"></a>
@@ -46,7 +46,7 @@ An arrest first called unconscious waited {unconscious} longer. For unknown prob
 
 ## Three rooms we had not opened
 
-We had explored the arrest records before writing the protocol, so those results are descriptive. Then we wrote down three predictions, froze the code, [registered both](https://osf.io/udrzg) and only afterwards downloaded the records.
+We had explored the arrest records before writing the protocol, so those results are descriptive. Then we wrote down three predictions, froze the code, [registered both](https://doi.org/10.17605/OSF.IO/UDRZG) and only afterwards downloaded the records.
 
 <p align="center"><img src="assets/sealed.webp" width="100%" alt="Three sealed black cases lift one after another and show pairs of light, the wine-red one always taller"></p>
 
