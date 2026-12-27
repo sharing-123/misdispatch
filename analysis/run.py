@@ -54,7 +54,7 @@ def download():
     year = "between '{0}-01-01T00:00:00' and '{0}-12-31T23:59:59'"
     arrests = f"(initial_call_type in{ARREST} OR final_call_type in{ARREST}) AND incident_datetime "
     jobs = [(NYC, DATA / f"nyc/a{y}.csv", NYC_COLUMNS, arrests + year.format(y), "incident_id") for y in range(2005, 2027)]
-    deaths = "call_final_disposition='Medical Examiner' AND on_scene_dttm is not null"
+    deaths = "call_final_disposition='Medical Examiner' AND call_type='Medical Incident'"
     jobs.append((SF, DATA / "sf/me.csv", SF_COLUMNS, deaths, "incident_number"))
     with ThreadPoolExecutor(6) as pool:
         paths = list(pool.map(fetch, jobs))

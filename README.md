@@ -151,13 +151,13 @@ The [notebook](https://colab.research.google.com/github/sharing-123/misdispatch/
 ```bash
 git clone https://github.com/sharing-123/misdispatch && cd misdispatch
 pip install -e ".[test]" && pytest
-python analysis/run.py          # downloads about 450 MB of public records and repeats the study
+python analysis/run.py          # about 450 MB of public records
 ```
 
 | Folder | Contents |
 |:--|:--|
 | [`src`](src/misdispatch) | The package |
-| [`protocol`](protocol) | The frozen protocol, its hashes and one amendment |
+| [`protocol`](protocol) | The frozen protocol, its hashes and its amendments |
 | [`analysis`](analysis) | The study scripts, two of them frozen |
 | [`results`](results) | Every estimate and aggregate table. No individual calls |
 | [`docs`](docs) | The 3D journey |
