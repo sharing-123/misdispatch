@@ -74,7 +74,7 @@ The share first called something else was 29.7% in 2005 and 34.6% in the first n
 `misdispatch` is also a small Python package. It takes any dispatch log with a first code, a final code and two times.
 
 ```bash
-pip install git+https://github.com/sharing-123/misdispatch
+pip install misdispatch
 misdispatch --demo
 ```
 

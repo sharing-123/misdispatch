@@ -60,7 +60,7 @@ This notebook measures how often New York City dispatchers first coded a cardiac
 
 ## 1. Install
 """)
-code("%pip install -q git+https://github.com/sharing-123/misdispatch matplotlib requests")
+code("%pip install -q misdispatch matplotlib requests")
 code("""
 import io, json
 from pathlib import Path

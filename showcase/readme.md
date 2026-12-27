@@ -74,7 +74,7 @@ The share first called something else was {y0} in 2005 and {y1} in the first nin
 `misdispatch` is also a small Python package. It takes any dispatch log with a first code, a final code and two times.
 
 ```bash
-pip install git+https://github.com/sharing-123/misdispatch
+pip install misdispatch
 misdispatch --demo
 ```
 
