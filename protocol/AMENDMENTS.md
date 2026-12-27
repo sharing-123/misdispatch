@@ -3,3 +3,5 @@
 The protocol and the two scripts in `sha256.txt` were frozen on 27 December 2026 at 01:09:59 UTC. The registration at https://osf.io/udrzg was submitted at 01:22:38 UTC, before any locked record was downloaded.
 
 Tests B1 to B4 have not changed. One analysis was added after their results were known and is labelled exploratory. It counts the calls received under each first code for every one that ended as an arrest (`analysis/07_robust.py`).
+
+One deviation was found when the download was repeated. The protocol defines six arrest codes, but the arrests of Part A had been retrieved with ARREST, ARREFC and ARREFT only. That missed 486 incidents under the other three, 440 of which would have entered the analysis. With all six codes the main ratio is 1.3576 instead of 1.3578 and the share coded late stays at 32.3%. The published numbers are those of the original retrieval (`analysis/12_code_check.py`, `results/code_check.json`).

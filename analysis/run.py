@@ -62,7 +62,9 @@ def download():
     d["t"] = pd.to_datetime(d["incident_datetime"])
     d["y"] = d["t"].dt.year
     d["incident_disposition_code"] = d["incident_disposition_code"].astype(str)
-    d.to_pickle(DATA / "nyc/nyc.pkl")
+    d.to_pickle(DATA / "nyc/nyc_wide.pkl")
+    seen = ["ARREST", "ARREFC", "ARREFT"]  # the study asked for these three only, see protocol/AMENDMENTS.md
+    d[d.initial_call_type.isin(seen) | d.final_call_type.isin(seen)].to_pickle(DATA / "nyc/nyc.pkl")
 
 
 def main():
@@ -75,8 +77,18 @@ def main():
     download()
     if sys.argv[1:] == ["download"]:
         return
-    steps = [["01_download_nyc_deaths.py"], ["04_locked_tests.py", "download"], *(["04_locked_tests.py", b] for b in ("B1", "B2", "B3"))]
-    steps += [["05_part_a.py"], ["06_census.py"], *(["07_robust.py", k] for k in ("B1", "B2", "B3", "eco", "ppv")), ["08_figures.py"]]
+    steps = [
+        ["01_download_nyc_deaths.py"],
+        ["04_locked_tests.py", "download"],
+        *(["04_locked_tests.py", b] for b in ("B1", "B2", "B3")),
+    ]
+    steps += [
+        ["05_part_a.py"],
+        ["06_census.py"],
+        *(["07_robust.py", k] for k in ("B1", "B2", "B3", "eco", "ppv")),
+        ["12_code_check.py", "../data/nyc/nyc_wide.pkl"],
+        ["08_figures.py"],
+    ]
     for script, *args in steps:
         print("::", script, *args, flush=True)
         subprocess.run([sys.executable, f"skrip/{script}", *args], cwd=WORK, check=True)
