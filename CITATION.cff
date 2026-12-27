@@ -3,6 +3,7 @@ message: If you use this software or its results, please cite it as below.
 title: "misdispatch: cardiac arrests first dispatched as something else, and the time they lost"
 type: software
 version: 0.1.0
+doi: 10.5281/zenodo.25680120
 date-released: 2026-12-27
 license: MIT
 repository-code: https://github.com/sharing-123/misdispatch

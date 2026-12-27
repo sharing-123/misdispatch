@@ -8,6 +8,7 @@
   <a href="https://sharing-123.github.io/misdispatch/"><img src="https://img.shields.io/badge/Enter_the-city-ffbe73?style=for-the-badge&labelColor=080605" alt="Open the 3D journey"></a>
   <a href="https://colab.research.google.com/github/sharing-123/misdispatch/blob/main/misdispatch.ipynb"><img src="https://img.shields.io/badge/Open_in-Colab-e0626a?style=for-the-badge&labelColor=080605&logo=googlecolab&logoColor=ffbe73" alt="Open the notebook in Colab"></a>
   <a href="https://osf.io/udrzg"><img src="https://img.shields.io/badge/OSF-registered-9c1430?style=for-the-badge&labelColor=080605" alt="The registration on OSF"></a>
+<a href="https://doi.org/10.5281/zenodo.25680120"><img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25680120-9c1430?style=for-the-badge&labelColor=080605" alt="Zenodo DOI"></a>
   <a href="https://github.com/sharing-123/misdispatch/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/sharing-123/misdispatch/ci.yml?style=for-the-badge&labelColor=080605&color=6d5f56&label=tests" alt="Test status"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/Licence-MIT-6d5f56?style=for-the-badge&labelColor=080605" alt="MIT licence"></a>
 </p>
@@ -165,7 +166,7 @@ python analysis/run.py          # about 450 MB of public records
 
 ## Cite
 
-Rafi MA. *misdispatch: cardiac arrests first dispatched as something else, and the time they lost.* 2026. GitHub turns [CITATION.cff](CITATION.cff) into other formats.
+Rafi MA. *misdispatch: cardiac arrests first dispatched as something else, and the time they lost.* 2026. Zenodo. [doi.org/10.5281/zenodo.25680120](https://doi.org/10.5281/zenodo.25680120). GitHub turns [CITATION.cff](CITATION.cff) into other formats.
 
 ## Sources and licences
 
