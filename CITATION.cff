@@ -13,6 +13,12 @@ authors:
   - family-names: Rafi
     given-names: Muhammad Allam
     orcid: https://orcid.org/0009-0000-3771-4486
+  - family-names: Liastuti
+    given-names: Lies Dina
+    orcid: https://orcid.org/0000-0002-0489-3665
+  - family-names: Suwana
+    given-names: Averina Geffanie
+    orcid: https://orcid.org/0000-0002-8514-7196
 references:
   - type: generic
     title: "The first code: preregistered tests of ambulance delay when a life-threatening emergency is first dispatched as something else"

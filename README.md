@@ -166,7 +166,7 @@ python analysis/run.py          # about 450 MB of public records
 
 ## Cite
 
-Rafi MA. *misdispatch: cardiac arrests first dispatched as something else, and the time they lost.* 2026. Zenodo. [doi.org/10.5281/zenodo.25680120](https://doi.org/10.5281/zenodo.25680120). GitHub turns [CITATION.cff](CITATION.cff) into other formats.
+Rafi MA, Liastuti LD, Suwana AG. *misdispatch: cardiac arrests first dispatched as something else, and the time they lost.* 2026. Zenodo. [doi.org/10.5281/zenodo.25680120](https://doi.org/10.5281/zenodo.25680120). GitHub turns [CITATION.cff](CITATION.cff) into other formats.
 
 ## Sources and licences
 
