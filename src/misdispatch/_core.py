@@ -11,7 +11,6 @@ import pandas as pd
 
 NYC_ARREST = ("ARREST", "ARREFC", "ARREFT", "ARRERF", "ARSTFC", "T-ARST")
 PRESETS = {
-    # New York City EMS Incident Dispatch Data, dataset 76xm-jjuj.
     "nyc": {
         "first": "initial_call_type",
         "final": "final_call_type",

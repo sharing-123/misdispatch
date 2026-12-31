@@ -248,7 +248,7 @@ nb.metadata = {
 for i, c in enumerate(nb.cells):
     c["id"] = f"cell-{i:02d}"
 install = next(c for c in nb.cells if c.cell_type == "code" and c.source.startswith("%pip"))
-source, install.source = install.source, "pass"  # the package is already here
+source, install.source = install.source, "pass"
 os.environ["PYTHONWARNINGS"] = "ignore"
 work = ROOT / ".cache" / "notebook"
 (work / "results").mkdir(parents=True, exist_ok=True)
